@@ -26,13 +26,15 @@ A estrutura de arquivos da extensão é organizada da seguinte forma:
 
 Em criação:
 
-Redesign do painel "Ações"
+* Redesign do painel "Ações"
+
 Planejadas:
 
-Filtros de eventos
-Audiências na capa dos autos
-Prazo na capa dos autos
+* Filtros de eventos
+* Audiências na capa dos autos
+* Prazo na capa dos autos
 Implementadas:
 
 Cores de localizadores
-Recados em preferências
+
+* Recados em preferências
