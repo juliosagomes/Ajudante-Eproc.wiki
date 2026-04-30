@@ -30,9 +30,12 @@ Em criação:
 
 Planejadas:
 
-* Filtros de eventos
+* Filtros de eventos:
+       * Unificação de eventos de intimação
+       * Personalizar eventos ocultos  
 * Audiências na capa dos autos
 * Prazo na capa dos autos
+
 
 Implementadas:
 
