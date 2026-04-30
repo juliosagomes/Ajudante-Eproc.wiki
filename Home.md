@@ -23,6 +23,16 @@ A estrutura de arquivos da extensão é organizada da seguinte forma:
 - `settings/`: Página de configurações (`settings.html`, `settings.css`, `settings.js`).
 
 ## Recursos:
-- **Lembretes em Preferências**: Possibilidade de inserir orientações adicionais a preferências
-- **Colorir Localizadores**: Possbilidade de adicionar cores aos localizadores
-- **Busca no campo "novo localizador**: Retira a necessidade do usuário scrollar até o novo localizador desejado ao realizar agendamento de minuta
+
+Em criação:
+
+Redesign do painel "Ações"
+Planejadas:
+
+Filtros de eventos
+Audiências na capa dos autos
+Prazo na capa dos autos
+Implementadas:
+
+Cores de localizadores
+Recados em preferências
