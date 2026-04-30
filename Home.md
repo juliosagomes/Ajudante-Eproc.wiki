@@ -37,4 +37,4 @@ Planejadas:
 Implementadas:
 
 * Cores de localizadores
-* * Recados em preferências
+* Recados em preferências
